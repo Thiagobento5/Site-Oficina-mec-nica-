@@ -1,0 +1,423 @@
+* {
+  margin: 0;
+}
+/*------------------ CABECALHO------------------------------------------*/
+
+header {
+  width: 100%;
+  height: 150px;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+img {
+  width: 200px;
+  height: auto;
+  margin: 50px;
+}
+
+.Detalhe {
+  width: 100%;
+  height: 10px;
+  background-color: rgb(114, 18, 18);
+}
+
+/*-----------------------LOGIN-------------------------------------------*/
+.login {
+  padding: 30px;
+  display: flex;
+  gap: 200px;
+  
+}
+
+.beneficios {
+  display: flex;
+  gap: 50px;
+  text-align: center;
+  margin-left: 60px;
+  margin-top: -50px;
+}
+.beneficios img {
+  width: 40px;
+  height: 40px;
+}
+
+.beneficios p {
+  margin-top: -45px;
+  text-align: center;
+  color: #d1993f;
+}
+
+.conteudoEsquerdo h2,
+.conteudoEsquerdo > p {
+  margin-left: 70px;
+}
+
+.conteudoEsquerdo h2 {
+  font-size: 60px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  line-height: 50px;
+}
+.conteudoEsquerdo p {
+  font-size: 25px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: #d1993f;
+}
+
+/*-----------------------lado direito-------------------------------------------*/
+
+.conteudoDireito {
+  text-align: center;
+  line-height: 30px;
+background-color: beige;
+  padding: 40px;
+  height: 350px;
+  border-radius: 30px;
+}
+.conteudoDireito img {
+  height: 60px;
+  width: auto;
+  margin-top: -12px;
+}
+
+.botoes {
+  line-height: 40px;
+}
+.botaoCadastrar p {
+  margin-bottom: 5px;
+  font-size: 18px;
+  border: none;
+}
+
+.botaoEntrar button {
+  width: 220px;
+}
+.botaoEntrar p {
+  font-size: 15px;
+}
+
+.botaoCadastrar button {
+  width: 220px;
+}
+
+.sistemaLogin {
+  margin-top: -35px;
+}
+
+/*----------------------- FORMULARIO--------------------------------------------*/
+.Formulario {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  margin: auto;
+  padding: 30px;
+  box-sizing: border-box;
+  gap: 50px;
+  background-color: beige;
+}
+
+/*----------- lado esquerdo-------------*/
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 58px;
+  color: brown;
+}
+
+p {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+ul {
+  line-height: 2;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+h2 {
+  margin-bottom: 10px;
+  font-size: 23px;
+  color: brown;
+}
+
+.botaoEsquerdo {
+  margin-left: 25%;
+  padding: 5px;
+  border-radius: 5px;
+  width: 150px;
+  font-size: 15px;
+  color: white;
+  background-color: rgb(26, 146, 76);
+  border: none;
+}
+
+/*---------------- lado Direito---------------*/
+
+.ladoDireito {
+  width: 50%;
+}
+.ladoDireito form {
+  width: 100%;
+}
+
+.ladoDireito fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  padding: 30px;
+  border-radius: 30px;
+  border: none;
+  background-color: beige;
+}
+
+.ladoDireito legend {
+  font-size: 25px;
+  font-weight: bold;
+  padding-top: 15px;
+  text-align: center;
+}
+
+.ladoDireito label {
+  font-weight: bold;
+}
+.ladoDireito label {
+  padding: 5px;
+}
+
+.ladoDireito input {
+  padding: 10px;
+  border-radius: 15px;
+  border: none;
+}
+
+select {
+  padding: 10px;
+  border-radius: 15px;
+  border: none;
+}
+
+textarea {
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.botaoDireito {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  background-color: brown;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/*---------------------------------- CHAMADA---------------------------*/
+
+.chamada {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 60px 15%;
+  background-image: url(Imagens/03.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.conteudoChamada p {
+  font-size: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.conteudoChamada h1 {
+  font-size: 70px;
+  color: brown;
+}
+
+.chamada img {
+  width: 60%;
+}
+
+.conteudoChamada p,
+h1 {
+  background-color: rgba(245, 245, 220, 0.137);
+  padding: 5px;
+  border-radius: 20px;
+}
+
+/*---------------------------------- SERVIÇOS--------------------------*/
+
+.servico {
+  width: 100%;
+  height: 80px;
+  background-color: black;
+  display: flex;
+  color: rgb(90, 36, 36);
+  justify-content: center;
+
+  font-size: 20px;
+  align-items: center;
+}
+
+.servico div {
+  display: flex;
+  color: white;
+  gap: 90px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  margin-top: 20px;
+}
+
+.servico div p {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.servico img {
+  width: 40px;
+  height: 40px;
+  margin: 10px;
+}
+
+.servico p span {
+  color: #f0c769;
+}
+
+.oferecimento {
+  text-align: center;
+  margin-top: 0;
+}
+
+.oferecimento h1 {
+  display: flex;
+  color: black;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 50px;
+}
+
+.oferecimento img {
+  height: 120px;
+  width: auto;
+}
+
+.oferecimento h1 span {
+  color: #d1993f;
+}
+
+.oferecimento p {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  color: rgb(104, 97, 97);
+  font-size: 20px;
+  margin-top: -90px;
+}
+
+.imagensServicos {
+  background-color: beige;
+  width: 300px;
+  height: 380px;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.listaServicos {
+  display: flex;
+  height: 480px;
+}
+
+.listaServicos img {
+  width: 50px;
+  height: auto;
+  margin: 10px;
+}
+
+.imagensServicos h3 {
+  margin-bottom: 15px;
+  font-size: 25px;
+  color: #d1993f;
+  margin-top: -15;
+}
+
+.imagensServicos p {
+  line-height: 25px;
+  color: rgb(104, 97, 97);
+}
+
+/*---------- logo carros ---------*/
+.logoCarro {
+  width: 100%;
+  height: 100px;
+  background-color: lightgrey;
+}
+.edicaoLogo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.edicaoLogo img {
+  width: 90px;
+  height: 70px;
+  object-fit: contain;
+  margin-top: 20px;
+}
+
+/*---------- logo carros ---------*/
+
+/*----------------RODAPÉ-------------------------*/
+
+.rodape {
+  display: flex;
+  gap: 60px;
+  background-color: black;
+  width: 97%;
+  height: 200px;
+  padding: 20px;
+  justify-content: center;
+  align-items: center;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.rodape1 h2 {
+  color: #d1993f;
+}
+
+.rodape1 p {
+  color: white;
+  line-height: 30px;
+}
+
+.rodape2 {
+  color: white;
+}
+
+.rodape2 h2 {
+  color: #d1993f;
+  margin-top: -25px;
+}
+
+.rodape3 h2 {
+  color: #d1993f;
+}
+.rodape3 p {
+  color: white;
+  font-size: 18px;
+  line-height: 25px;
+  margin-top: 20px;
+}
